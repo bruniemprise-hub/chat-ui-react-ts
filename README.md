@@ -1,29 +1,28 @@
-# 💬 Chat UI
+💬 Chat UI (React + TypeScript)
 
-Interface de chat em tempo real com WebSocket simulado.
+A real-time chat interface with multiple rooms, bot responses and a typing indicator — WebSocket behavior simulated with setTimeout and Zustand for reactive state management.
 
-## Tecnologias
-- React 18 + TypeScript
-- Zustand (estado global)
+## 🚀 Tech Stack
+- React 18
+- TypeScript
+- Zustand (global state)
 - Tailwind CSS v3
-- WebSocket simulado com setTimeout
+- Simulated WebSocket (setTimeout hooks)
 
-## Funcionalidades
-- 4 salas de chat (general, react, devops, random)
-- Respostas automáticas de bots simulados
-- Indicador de digitacao animado
-- Contador de mensagens nao lidas por sala
-- Picker de emojis
-- Envio com Enter ou botao
-- Auto-scroll para ultima mensagem
-- Usuarios online/offline na sidebar
-- Layout responsivo dark mode
+## ✨ Features
+- 4 chat rooms: general, react, devops, random
+- Simulated bot responses per room context
+- Animated typing indicator (3-dot bounce)
+- Unread message count per room
+- Emoji picker panel
+- Send message with Enter key or button
+- Auto-scroll to latest message
+- Online / offline user list in sidebar
+- Responsive dark mode layout
 
-## Como rodar
-npm install npm run dev
-
-text
-
-
-## Build
-npm run build
+## 📦 Getting Started
+```bash
+git clone https://github.com/bruniemprise-hub/chat-ui-react-ts.git
+cd chat-ui-react-ts
+npm install
+npm run dev
